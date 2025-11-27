@@ -1,0 +1,8 @@
+Mount the following routes in your main app.js:
+
+const guestsRoutes = require('./routes/guestsRoutes');
+const paymentWebhooks = require('./routes/payment_webhooks');
+app.use('/api/guests', guestsRoutes);
+app.use('/api/payments/webhooks', paymentWebhooks);
+
+Also ensure CORS and body parser are configured for raw body when verifying signatures (some webhooks require raw body).

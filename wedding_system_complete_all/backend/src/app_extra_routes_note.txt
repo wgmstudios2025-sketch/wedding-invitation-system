@@ -1,0 +1,6 @@
+NOTE: The main app.js should mount payment webhooks as follows:
+
+const paymentWebhooks = require('./routes/payment_webhooks');
+app.use('/api/payments/webhooks', paymentWebhooks);
+
+Ensure environment variables SELCOM_SECRET and FLUTTERWAVE_SECRET are set.
